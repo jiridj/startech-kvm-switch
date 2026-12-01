@@ -1,0 +1,4 @@
+bin/
+kvm-switch.app/
+*.o
+.DS_Store
